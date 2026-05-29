@@ -89,3 +89,113 @@ button {
 button:hover {
   background-color: #5b95a3;
 }
+
+/* =========================
+   TABLETS
+========================= */
+@media (max-width: 992px) {
+  .container {
+    width: 90%;
+    height: auto;
+  }
+
+  .left,
+  .right {
+    padding: 30px 20px;
+  }
+
+  .left img {
+    width: 200px;
+  }
+
+  .form-box {
+    width: 85%;
+  }
+
+  .form-box h2 {
+    font-size: 1.7rem;
+  }
+}
+
+/* =========================
+   MOBILE DEVICES
+========================= */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+    height: auto;
+  }
+
+  .container {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+
+  .left {
+    padding: 40px 20px 20px;
+  }
+
+  .left img {
+    width: 160px;
+  }
+
+  .right {
+    padding: 20px;
+  }
+
+  .form-box {
+    width: 100%;
+  }
+
+  .form-box h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+  }
+
+  .form-box input {
+    padding: 14px;
+    font-size: 1rem;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 1rem;
+  }
+}
+
+/* =========================
+   SMALL MOBILE DEVICES
+========================= */
+@media (max-width: 480px) {
+  .container {
+    border-radius: 10px;
+  }
+
+  .left img {
+    width: 130px;
+  }
+
+  .form-box h2 {
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+  }
+
+  .form-box label {
+    font-size: 0.9rem;
+  }
+
+  .form-box input {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+
+  .forgot {
+    font-size: 0.85rem;
+  }
+
+  button {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}
